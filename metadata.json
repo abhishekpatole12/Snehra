@@ -1,0 +1,6 @@
+{
+  "name": "SNEHRA",
+  "description": "SNEHRA — Fine gold jewellery house in Pune, Maharashtra, India. Crafted for every version of you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
